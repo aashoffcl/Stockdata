@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+body { margin: 0; background: #F4F5F3; font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.boot { min-height: 100vh; display: flex; align-items: center; justify-content: center; color: #5C6660; font-size: 15px; }
+.font-display { font-family: 'Space Grotesk', sans-serif; }
+.font-mono { font-family: 'IBM Plex Mono', monospace; }
+input[type=number]::-webkit-inner-spin-button { opacity: 0.4; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
